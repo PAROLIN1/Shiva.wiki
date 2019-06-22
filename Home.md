@@ -7,4 +7,4 @@ J’ai aussi créé une chaine gaming via Pouppi PurplePig ( chaîne en travaux)
 
 Je veux ici développer une monnaie qui n'a qu'une vocation être gratuite et libre d'accès, à travers le #sendIloveyou et mon #sendgeneureka 
 
-https://lestribulationsdunejoueusehome.files.wordpress.com/2019/03/img_-5fz4yn.jpg  https://lestribulationsdunejoueusehome.files.wordpress.com/2019/03/img_-5fz4yn.jpg? https://lestribulationsdunejoueusehome.files.wordpress.com/2019/03/img_-5fz4yn.jpg?https://lestribulationsdunejoueuse.com/img_-5fz4yn/ https://lestribulationsdunejoueusehome.files.wordpress.com/2019/03/img_-5fz4yn.jpg https://lestribulationsdunejoueusehome.files.wordpress.com/2019/03/img_-5fz4yn.jpg?w=300" data-large-https://lestribulationsdunejoueusehome.files.wordpress.com/2019/03/img_-5fz4yn.jpg?w=720">)
+https://lestribulationsdunejoueusehome.files.wordpress.com/2019/03/img_-5fz4yn.jpg  
